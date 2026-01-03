@@ -1,0 +1,1066 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS MiniProject Day7</title>
+</head>
+<style>
+
+/*1.Employee Management System*/
+.container {
+    max-width: 900px;
+    margin: auto;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+form input {
+    flex: 1;
+    padding: 8px;
+}
+
+form button {
+    padding: 8px 15px;
+    background: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+form button:hover {
+    background: #0056b3;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table th, table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+
+table th {
+    background: #007bff;
+    color: white;
+}
+
+.action-btn {
+    padding: 5px 10px;
+    background: #28a745;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.action-btn:hover {
+    background: #1e7e34;
+}
+
+/* 📱 Media Queries */
+
+/* Tablets */
+@media (max-width: 768px) {
+    form {
+        flex-direction: column;
+    }
+
+    table th, table td {
+        font-size: 14px;
+        padding: 8px;
+    }
+}
+
+/* Mobile Phones */
+@media (max-width: 480px) {
+    h1 {
+        font-size: 20px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+}
+
+/*2. Library Management System (Using Constructor) */
+.container {
+    max-width: 900px;
+    margin: auto;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+form input, #search {
+    flex: 1;
+    padding: 8px;
+}
+
+form button {
+    padding: 8px 15px;
+    background-color: #6f42c1;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #59339d;
+}
+
+#search {
+    margin-bottom: 15px;
+    width: 100%;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table th, table td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+table th {
+    background-color: #6f42c1;
+    color: white;
+}
+
+/* 📱 Media Queries */
+
+/* Tablet */
+@media (max-width: 768px) {
+    form {
+        flex-direction: column;
+    }
+
+    table th, table td {
+        font-size: 14px;
+        padding: 8px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    h1 {
+        font-size: 20px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+}
+
+
+/*3. Student Record Manager (Using Constructor & Prototypes)*/
+.container {
+    max-width: 900px;
+    margin: auto;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+form input {
+    flex: 1;
+    padding: 8px;
+}
+
+form button {
+    padding: 8px 15px;
+    background-color: #198754;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #146c43;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table th, table td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+table th {
+    background-color: #198754;
+    color: white;
+}
+
+/* 📱 Media Queries */
+
+/* Tablet */
+@media (max-width: 768px) {
+    form {
+        flex-direction: column;
+    }
+
+    table th, table td {
+        font-size: 14px;
+        padding: 8px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    h1 {
+        font-size: 20px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+}
+
+
+/*4.Budget Manager (Using Modules + Factory Functions)*/
+.container {
+    max-width: 600px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.form input, .form select {
+    flex: 1;
+    padding: 8px;
+}
+
+.form button {
+    padding: 8px 15px;
+    background: #0d6efd;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.form button:hover {
+    background: #084298;
+}
+
+.summary p {
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+/* 📱 Media Queries */
+
+/* Tablet */
+@media (max-width: 768px) {
+    .form {
+        flex-direction: column;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    h1 {
+        font-size: 20px;
+    }
+
+    .summary p {
+        font-size: 16px;
+    }
+}
+
+
+/*5.Shopping Cart System*/
+.container {
+    max-width: 1000px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+h1, h2 {
+    text-align: center;
+}
+
+.products {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.product {
+    flex: 1;
+    border: 1px solid #ddd;
+    padding: 15px;
+    text-align: center;
+}
+
+.product button {
+    padding: 8px 15px;
+    background-color: #0d6efd;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.product button:hover {
+    background-color: #084298;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+table th, table td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+table th {
+    background-color: #0d6efd;
+    color: white;
+}
+
+.qty-btn {
+    padding: 4px 8px;
+    margin: 0 5px;
+    cursor: pointer;
+}
+
+.remove-btn {
+    background: #dc3545;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+.grand-total {
+    text-align: right;
+    margin-top: 15px;
+}
+
+/* 📱 Media Queries */
+
+/* Tablet */
+@media (max-width: 768px) {
+    .products {
+        flex-direction: column;
+    }
+
+    table th, table td {
+        font-size: 14px;
+        padding: 8px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    h1 {
+        font-size: 20px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+}
+
+
+
+/*6.Bank Account Management   */
+.container {
+    max-width: 500px;
+    margin: auto;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.account-info {
+    background: #e9ecef;
+    padding: 15px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+
+.actions {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.actions input {
+    flex: 1;
+    padding: 8px;
+}
+
+.actions button {
+    padding: 8px 12px;
+    border: none;
+    cursor: pointer;
+    color: white;
+}
+
+.actions button:nth-child(2) {
+    background-color: #198754;
+}
+
+.actions button:nth-child(3) {
+    background-color: #dc3545;
+}
+
+.actions button:hover {
+    opacity: 0.9;
+}
+
+.message {
+    text-align: center;
+    font-weight: bold;
+}
+
+/* 📱 Media Queries */
+
+/* Tablet */
+@media (max-width: 768px) {
+    .actions {
+        flex-direction: column;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    h1 {
+        font-size: 20px;
+    }
+}
+
+
+
+
+
+
+
+</style>
+<body>
+    <h1>1.Employee Management System</h1>
+<div class="container">
+    <h1>Employee Management System</h1>
+
+    <form id="employeeForm">
+        <input type="text" id="name" placeholder="Employee Name" required>
+        <input type="text" id="position" placeholder="Position" required>
+        <input type="number" id="salary" placeholder="Salary" required>
+        <button type="submit">Add Employee</button>
+    </form>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Position</th>
+                <th>Salary ($)</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="employeeTable">
+        </tbody>
+    </table>
+</div>
+
+
+
+
+    <h1>2. Library Management System (Using Constructor) </h1>
+<div class="containertwo">
+    <h1>Library Management System</h1>
+
+    <form id="bookForm">
+        <input type="text" id="title" placeholder="Book Title" required>
+        <input type="text" id="author" placeholder="Author" required>
+        <input type="number" id="year" placeholder="Year" required>
+        <button type="submit">Add Book</button>
+    </form>
+
+    <input type="text" id="search" placeholder="Search by title..." onkeyup="searchBooks()">
+
+    <table>
+        <thead>
+            <tr>
+                <th>Title</th>
+                <th>Author</th>
+                <th>Year</th>
+            </tr>
+        </thead>
+        <tbody id="bookTable"></tbody>
+    </table>
+</div>
+
+
+
+
+    <h1>3. Student Record Manager (Using Constructor & Prototypes)</h1>
+<div class="container">
+    <h1>Student Record Manager</h1>
+
+    <form id="studentForm">
+        <input type="text" id="name" placeholder="Student Name" required>
+        <input type="number" id="roll" placeholder="Roll Number" required>
+        <input type="number" id="marks" placeholder="Marks (0–100)" required>
+        <button type="submit">Add Student</button>
+    </form>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Roll No</th>
+                <th>Marks</th>
+                <th>Grade</th>
+            </tr>
+        </thead>
+        <tbody id="studentTable"></tbody>
+    </table>
+</div>
+
+
+    <h1>4.Budget Manager (Using Modules + Factory Functions)</h1>
+<div class="container">
+    <h1>Budget Manager</h1>
+
+    <div class="form">
+        <input type="text" id="desc" placeholder="Description">
+        <input type="number" id="amount" placeholder="Amount">
+        <select id="type">
+            <option value="income">Income</option>
+            <option value="expense">Expense</option>
+        </select>
+        <button onclick="addTransaction()">Add</button>
+    </div>
+
+    <div class="summary">
+        <p>Total Income: ₹<span id="income">0</span></p>
+        <p>Total Expense: ₹<span id="expense">0</span></p>
+        <p>Balance: ₹<span id="balance">0</span></p>
+    </div>
+</div>
+
+
+
+
+
+    <h1>5.Shopping Cart System</h1>
+<div class="container">
+    <h1>Shopping Cart System</h1>
+
+    <div class="products">
+        <div class="product">
+            <h3>Product A</h3>
+            <p>Price: ₹500</p>
+            <button onclick="addToCart('Product A', 500)">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <h3>Product B</h3>
+            <p>Price: ₹800</p>
+            <button onclick="addToCart('Product B', 800)">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <h3>Product C</h3>
+            <p>Price: ₹1200</p>
+            <button onclick="addToCart('Product C', 1200)">Add to Cart</button>
+        </div>
+    </div>
+
+    <h2>Cart</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Item</th>
+                <th>Price</th>
+                <th>Qty</th>
+                <th>Total</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="cartTable"></tbody>
+    </table>
+
+    <h3 class="grand-total">Grand Total: ₹<span id="grandTotal">0</span></h3>
+</div>
+
+
+
+
+
+
+
+
+    <h1>6.Bank Account Management   </h1>
+
+<div class="container">
+    <h1>Bank Account Management</h1>
+
+    <div class="account-info">
+        <p><strong>Account Number:</strong> <span id="accNumber">123456789</span></p>
+        <p><strong>Balance:</strong> ₹<span id="balance">0</span></p>
+    </div>
+
+    <div class="actions">
+        <input type="number" id="amount" placeholder="Enter Amount">
+        <button onclick="deposit()">Deposit</button>
+        <button onclick="withdraw()">Withdraw</button>
+    </div>
+
+    <p class="message" id="message"></p>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script>
+
+        //1.Employee Management System//
+// Employee constructor function
+function Employee(name, position, salary) {
+    this.name = name;
+    this.position = position;
+    this.salary = salary;
+
+    this.increaseSalary = function (amount) {
+        this.salary += amount;
+    };
+}
+
+let employees = [];
+
+// Add employee
+document.getElementById("employeeForm").addEventListener("submit", function (e) {
+    e.preventDefault();
+
+    const name = document.getElementById("name").value;
+    const position = document.getElementById("position").value;
+    const salary = parseFloat(document.getElementById("salary").value);
+
+    const employee = new Employee(name, position, salary);
+    employees.push(employee);
+
+    displayEmployees();
+    this.reset();
+});
+
+// Display employees in table
+function displayEmployees() {
+    const tableBody = document.getElementById("employeeTable");
+    tableBody.innerHTML = "";
+
+    employees.forEach((emp, index) => {
+        const row = document.createElement("tr");
+
+        row.innerHTML = `
+            <td>${emp.name}</td>
+            <td>${emp.position}</td>
+            <td>${emp.salary.toFixed(2)}</td>
+            <td>
+                <button class="action-btn" onclick="increaseSalary(${index})">
+                    Increase Salary
+                </button>
+            </td>
+        `;
+
+        tableBody.appendChild(row);
+    });
+}
+
+// Increase salary dynamically
+function increaseSalary(index) {
+    employees[index].increaseSalary(500);
+    displayEmployees();
+}
+
+
+
+        //2. Library Management System (Using Constructor) //
+// Book constructor
+function Book(title, author, year) {
+    this.title = title;
+    this.author = author;
+    this.year = year;
+}
+
+let books = [];
+
+// Add book
+document.getElementById("bookForm").addEventListener("submit", function (e) {
+    e.preventDefault();
+
+    const title = document.getElementById("title").value;
+    const author = document.getElementById("author").value;
+    const year = document.getElementById("year").value;
+
+    const book = new Book(title, author, year);
+    books.push(book);
+
+    displayBooks(books);
+    this.reset();
+});
+
+// Display books
+function displayBooks(bookList) {
+    const table = document.getElementById("bookTable");
+    table.innerHTML = "";
+
+    bookList.forEach(book => {
+        const row = document.createElement("tr");
+        row.innerHTML = `
+            <td>${book.title}</td>
+            <td>${book.author}</td>
+            <td>${book.year}</td>
+        `;
+        table.appendChild(row);
+    });
+}
+
+// Search books by title
+function searchBooks() {
+    const searchValue = document.getElementById("search").value.toLowerCase();
+    const filteredBooks = books.filter(book =>
+        book.title.toLowerCase().includes(searchValue)
+    );
+
+    displayBooks(filteredBooks);
+}
+
+
+        //3. Student Record Manager (Using Constructor & Prototypes)//
+// Student constructor
+function Student(name, roll, marks) {
+    this.name = name;
+    this.roll = roll;
+    this.marks = marks;
+}
+
+// Prototype method to calculate grade
+Student.prototype.calculateGrade = function () {
+    if (this.marks >= 90) return "A+";
+    if (this.marks >= 80) return "A";
+    if (this.marks >= 70) return "B";
+    if (this.marks >= 60) return "C";
+    if (this.marks >= 50) return "D";
+    return "F";
+};
+
+let students = [];
+
+// Add student
+document.getElementById("studentForm").addEventListener("submit", function (e) {
+    e.preventDefault();
+
+    const name = document.getElementById("name").value;
+    const roll = document.getElementById("roll").value;
+    const marks = parseInt(document.getElementById("marks").value);
+
+    const student = new Student(name, roll, marks);
+    students.push(student);
+
+    displayStudents();
+    this.reset();
+});
+
+// Display students with grades
+function displayStudents() {
+    const table = document.getElementById("studentTable");
+    table.innerHTML = "";
+
+    students.forEach(student => {
+        const row = document.createElement("tr");
+        row.innerHTML = `
+            <td>${student.name}</td>
+            <td>${student.roll}</td>
+            <td>${student.marks}</td>
+            <td>${student.calculateGrade()}</td>
+        `;
+        table.appendChild(row);
+    });
+}
+
+
+
+
+        //4.Budget Manager (Using Modules + Factory Functions)//
+// Factory function module
+let incomes = [];
+let expenses = [];
+
+export function addIncome(amount) {
+    incomes.push(amount);
+}
+
+export function addExpense(amount) {
+    expenses.push(amount);
+}
+
+export function getBalance() {
+    const totalIncome = incomes.reduce((sum, val) => sum + val, 0);
+    const totalExpense = expenses.reduce((sum, val) => sum + val, 0);
+
+    return {
+        income: totalIncome,
+        expense: totalExpense,
+        balance: totalIncome - totalExpense
+    };
+}
+
+
+
+
+
+
+
+
+        //5.Shopping Cart System//
+let cart = [];
+
+// Add item to cart
+function addToCart(name, price) {
+    const existingItem = cart.find(item => item.name === name);
+
+    if (existingItem) {
+        existingItem.qty++;
+    } else {
+        cart.push({ name, price, qty: 1 });
+    }
+
+    displayCart();
+}
+
+// Display cart
+function displayCart() {
+    const table = document.getElementById("cartTable");
+    table.innerHTML = "";
+    let grandTotal = 0;
+
+    cart.forEach((item, index) => {
+        const total = item.price * item.qty;
+        grandTotal += total;
+
+        const row = document.createElement("tr");
+        row.innerHTML = `
+            <td>${item.name}</td>
+            <td>₹${item.price}</td>
+            <td>
+                <button class="qty-btn" onclick="changeQty(${index}, -1)">-</button>
+                ${item.qty}
+                <button class="qty-btn" onclick="changeQty(${index}, 1)">+</button>
+            </td>
+            <td>₹${total}</td>
+            <td>
+                <button class="remove-btn" onclick="removeItem(${index})">
+                    Remove
+                </button>
+            </td>
+        `;
+        table.appendChild(row);
+    });
+
+    document.getElementById("grandTotal").textContent = grandTotal;
+}
+
+// Change quantity
+function changeQty(index, change) {
+    cart[index].qty += change;
+
+    if (cart[index].qty <= 0) {
+        cart.splice(index, 1);
+    }
+
+    displayCart();
+}
+
+// Remove item
+function removeItem(index) {
+    cart.splice(index, 1);
+    displayCart();
+}
+
+
+
+
+
+
+
+
+
+
+        //6.Bank Account Management   //
+// BankAccount constructor
+function BankAccount(accountNumber, balance) {
+    this.accountNumber = accountNumber;
+    this.balance = balance;
+}
+
+// Deposit method
+BankAccount.prototype.deposit = function (amount) {
+    this.balance += amount;
+    return "Deposit successful!";
+};
+
+// Withdraw method
+BankAccount.prototype.withdraw = function (amount) {
+    if (amount > this.balance) {
+        return "Insufficient balance!";
+    }
+    this.balance -= amount;
+    return "Withdrawal successful!";
+};
+
+// Create account
+const account = new BankAccount("123456789", 0);
+
+// Update UI
+function updateUI(message) {
+    document.getElementById("balance").textContent = account.balance;
+    document.getElementById("message").textContent = message;
+}
+
+// Deposit action
+function deposit() {
+    const amount = Number(document.getElementById("amount").value);
+    if (amount <= 0) return;
+
+    const msg = account.deposit(amount);
+    updateUI(msg);
+    document.getElementById("amount").value = "";
+}
+
+// Withdraw action
+function withdraw() {
+    const amount = Number(document.getElementById("amount").value);
+    if (amount <= 0) return;
+
+    const msg = account.withdraw(amount);
+    updateUI(msg);
+    document.getElementById("amount").value = "";
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS MiniProject Day8</title>
+</head>
+<style>
+/*1.*/
+.container {
+  background: white;
+  padding: 20px;
+  width: 350px;
+  text-align: center;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+h1 {
+  margin-bottom: 15px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+}
+
+button {
+  padding: 10px;
+  width: 100%;
+  background: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+#result {
+  margin-top: 15px;
+  font-weight: bold;
+  color: green;
+}
+
+/* 📱 Mobile Devices */
+@media (max-width: 600px) {
+  .container {
+    width: 90%;
+  }
+
+  h1 {
+    font-size: 20px;
+  }
+}
+
+/* 💻 Large Screens */
+@media (min-width: 1000px) {
+  .container {
+    width: 400px;
+  }
+}
+
+/*2.*/
+.container {
+  background-color: #ffffff;
+  padding: 25px;
+  width: 350px;
+  text-align: center;
+  border-radius: 8px;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+}
+
+h1 {
+  margin-bottom: 15px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #1e7e34;
+}
+
+#result {
+  margin-top: 15px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* 📱 Mobile */
+@media (max-width: 600px) {
+  .container {
+    width: 90%;
+  }
+}
+/*3.*/
+
+/*4.*/
+
+/*5.*/
+
+/*6.*/
+
+
+
+
+
+
+
+
+
+
+</style>
+<body>
+    <h1>1.Username Generator</h1>
+        <div class="container">
+    <h1>Username Generator</h1>
+
+    <input type="text" id="firstName" placeholder="Enter First Name">
+    <input type="text" id="lastName" placeholder="Enter Last Name">
+
+    <button onclick="generateUsername()">Generate Username</button>
+
+    <p id="result"></p>
+  </div>
+
+    <h1>2.Palindrome Checker</h1>
+<div class="container">
+    <h1>Palindrome Checker</h1>
+
+    <input type="text" id="textInput" placeholder="Enter a word or sentence">
+
+    <button onclick="checkPalindrome()">Check</button>
+
+    <p id="result"></p>
+  </div>
+    <h1>3.</h1>
+
+    <h1>4.</h1>
+
+    <h1>5.</h1>
+
+    <h1>6.</h1>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script>
+//1.//
+function generateUsername() {
+  const firstName = document.getElementById("firstName").value.trim();
+  const lastName = document.getElementById("lastName").value.trim();
+  const result = document.getElementById("result");
+
+  if (firstName === "" || lastName === "") {
+    result.textContent = "Please enter both names.";
+    result.style.color = "red";
+    return;
+  }
+
+  const firstPart = firstName.substring(0, 3).toLowerCase();
+  const lastPart = lastName.substring(0, 3).toLowerCase();
+  const randomNumber = Math.floor(100 + Math.random() * 900);
+
+  const username = firstPart + lastPart + randomNumber;
+
+  result.textContent = "Generated Username: " + username;
+  result.style.color = "green";
+}
+
+//2.//
+function checkPalindrome() {
+  const input = document.getElementById("textInput").value;
+  const result = document.getElementById("result");
+
+  if (input.trim() === "") {
+    result.textContent = "Please enter some text.";
+    result.style.color = "red";
+    return;
+  }
+
+  // Remove spaces & special characters, convert to lowercase
+  const cleanedText = input
+    .toLowerCase()
+    .replace(/[^a-z0-9]/g, "");
+
+  // Reverse the cleaned text
+  const reversedText = cleanedText
+    .split("")
+    .reverse()
+    .join("");
+
+  if (cleanedText === reversedText) {
+    result.textContent = "Palindrome";
+    result.style.color = "green";
+  } else {
+    result.textContent = "Not a Palindrome";
+    result.style.color = "red";
+  }
+}
+
+//3.//
+
+//4.//
+
+//5.//
+
+//6.//
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS MiniProject Day5</title>
+</head>
+<style>
+/* 1.Student Grade Calculator */
+.container {
+  background: white;
+  padding: 25px;
+  width: 400px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+.inputs input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  font-size: 16px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  background: #4CAF50;
+  color: white;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+button:hover {
+  background: #45a049;
+}
+
+.result {
+  margin-top: 20px;
+  font-size: 18px;
+}
+
+/* 📱 Media Query for Mobile */
+@media (max-width: 600px) {
+  .container {
+    width: 90%;
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+
+  button {
+    font-size: 14px;
+  }
+}
+/*2.Grocery Shopping List */
+.containerone {
+  background: white;
+  width: 400px;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.containerone h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.containerone .input-section {
+  display: flex;
+  gap: 10px;
+}
+
+.containerone input {
+  flex: 1;
+  padding: 10px;
+  font-size: 16px;
+}
+
+.containerone button {
+  padding: 10px 15px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.containerone button:hover {
+  background-color: #45a049;
+}
+
+.containerone ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+.containerone li {
+  background: #eee;
+  padding: 10px;
+  margin-bottom: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 5px;
+}
+
+.containerone .remove-btn {
+  background: red;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+/* 📱 Media Query for Mobile */
+@media (max-width: 600px) {
+  .containerone {
+    width: 90%;
+  }
+
+  .containerone .input-section {
+    flex-direction: column;
+  }
+
+  .containerone button {
+    width: 100%;
+  }
+}
+
+/*3.Tip Calculator*/
+.containertwo {
+  background: white;
+  width: 350px;
+  padding: 25px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.containertwo h1 {
+  margin-bottom: 20px;
+}
+
+.containertwo input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  font-size: 16px;
+}
+
+.containertwo button {
+  width: 100%;
+  padding: 12px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  border-radius: 5px;
+}
+
+.containertwo button:hover {
+  background-color: #45a049;
+}
+
+.containertwo .result {
+  margin-top: 20px;
+  font-size: 18px;
+}
+
+/* 📱 Media Query for Mobile Devices */
+@media (max-width: 600px) {
+  .containertwo {
+    width: 90%;
+    padding: 20px;
+  }
+
+  .containertwo h1 {
+    font-size: 22px;
+  }
+
+  .containertwo button {
+    font-size: 14px;
+  }
+}
+
+/*4.Basic To-Do List (Console Version)*/
+.containerthree {
+  background: white;
+  width: 380px;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.containerthree h1 {
+  margin-bottom: 20px;
+}
+
+.containerthree input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  font-size: 16px;
+}
+
+.containerthree button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 8px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.containerthree button:hover {
+  background-color: #45a049;
+}
+
+.containerthree .note {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #555;
+}
+
+/* 📱 Media Query */
+@media (max-width: 600px) {
+  .containerthree {
+    width: 90%;
+    padding: 20px;
+  }
+
+ .containerthree h1 {
+    font-size: 22px;
+  }
+}
+
+/*5.Bill Splitting Calculator */
+.containerfour {
+  background: white;
+  width: 360px;
+  padding: 25px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.containerfour h1 {
+  margin-bottom: 20px;
+}
+
+.containerfour input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  font-size: 16px;
+}
+
+.containerfour button {
+  width: 100%;
+  padding: 12px;
+  background-color: #2196F3;
+  color: white;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.containerfour button:hover {
+  background-color: #1e88e5;
+}
+
+.containerfour .result {
+  margin-top: 20px;
+  font-size: 18px;
+}
+
+/* 📱 Media Query for Mobile */
+@media (max-width: 600px) {
+  .containerfour {
+    width: 90%;
+    padding: 20px;
+  }
+
+ .containerfour h1 {
+    font-size: 22px;
+  }
+
+ .containerfour button {
+    font-size: 14px;
+  }
+}
+
+/*6.Shopping Cart System  */
+.containerfive {
+  background: white;
+  width: 600px;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.containerfive h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.containerfive .products {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.containerfive .product {
+  background: #eee;
+  padding: 15px;
+  width: 30%;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.containerfive button {
+  padding: 8px 12px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.containerfive button:hover {
+  background-color: #45a049;
+}
+
+.containerfive .cart {
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* 📱 Media Query for Mobile */
+@media (max-width: 768px) {
+  .containerfive {
+    width: 90%;
+  }
+
+ .containerfive .products {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+ .containerfive .product {
+    width: 100%;
+  }
+}
+
+
+
+
+
+
+
+
+
+</style>
+<body>
+     <div class="container">
+    <h1>1.Student Grade Calculator</h1>
+
+    <div class="inputs">
+      <input type="number" id="sub1" placeholder="Subject 1 Marks">
+      <input type="number" id="sub2" placeholder="Subject 2 Marks">
+      <input type="number" id="sub3" placeholder="Subject 3 Marks">
+      <input type="number" id="sub4" placeholder="Subject 4 Marks">
+      <input type="number" id="sub5" placeholder="Subject 5 Marks">
+    </div>
+
+    <button onclick="calculateGrade()">Calculate</button>
+
+    <div class="result">
+      <p id="total"></p>
+      <p id="average"></p>
+      <p id="grade"></p>
+    </div>
+  </div>
+
+
+  <h1>2.Grocery Shopping List </h1>
+<div class="containerone">
+    <h1>Grocery Shopping List</h1>
+
+    <div class="input-section">
+      <input type="text" id="itemInput" placeholder="Enter grocery item">
+      <button onclick="addItem()">Add Item</button>
+    </div>
+
+    <ul id="groceryList"></ul>
+  </div>
+
+
+<h1>3.Tip Calculator</h1>
+<div class="containertwo">
+    <h1>Tip Calculator</h1>
+
+    <input type="number" id="billAmount" placeholder="Enter Bill Amount">
+    <input type="number" id="tipPercent" placeholder="Enter Tip Percentage">
+
+    <button onclick="calculate()">Calculate</button>
+
+    <div class="result">
+      <p id="tipResult"></p>
+      <p id="totalResult"></p>
+    </div>
+  </div>
+
+<h1>4.Basic To-Do List (Console Version)</h1>
+<div class="containerthree">
+    <h1>Console To-Do List</h1>
+
+    <input type="text" id="taskInput" placeholder="Enter task name">
+    <button onclick="addTaskUI()">Add Task</button>
+    <button onclick="viewTasks()">View Tasks (Console)</button>
+
+    <input type="number" id="deleteIndex" placeholder="Task index to delete">
+    <button onclick="deleteTaskUI()">Delete Task</button>
+
+    <p class="note">👉 Open browser console to see task list</p>
+  </div>
+
+
+<h1>5.Bill Splitting Calculator </h1>
+
+  <div class="containerfour">
+    <h1>Bill Splitting Calculator</h1>
+
+    <input type="number" id="billAmount" placeholder="Enter total bill amount">
+    <input type="number" id="peopleCount" placeholder="Number of people">
+
+    <button onclick="splitBill()">Split Bill</button>
+
+    <div class="result">
+      <p id="perPerson"></p>
+    </div>
+  </div>
+
+
+<h1>6.Shopping Cart System  </h1>
+ <div class="containerfive">
+    <h1>Shopping Cart</h1>
+
+    <div class="products">
+      <div class="product">
+        <h3>Item 1</h3>
+        <p>Price: ₹100</p>
+        <button onclick="addToCart(100)">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <h3>Item 2</h3>
+        <p>Price: ₹200</p>
+        <button onclick="addToCart(200)">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <h3>Item 3</h3>
+        <p>Price: ₹150</p>
+        <button onclick="addToCart(150)">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="cart">
+      <h2>Total Amount</h2>
+      <p id="total">₹0</p>
+      <button onclick="clearCart()">Clear Cart</button>
+    </div>
+  </div>
+
+
+  <script>
+// 1.Student Grade Calculator//
+function calculateGrade() {
+  let s1 = Number(document.getElementById("sub1").value);
+  let s2 = Number(document.getElementById("sub2").value);
+  let s3 = Number(document.getElementById("sub3").value);
+  let s4 = Number(document.getElementById("sub4").value);
+  let s5 = Number(document.getElementById("sub5").value);
+
+  let total = s1 + s2 + s3 + s4 + s5;
+  let average = total / 5;
+  let grade = "";
+
+  if (average >= 90) {
+    grade = "A";
+  } else if (average >= 75) {
+    grade = "B";
+  } else if (average >= 50) {
+    grade = "C";
+  } else {
+    grade = "F";
+  }
+
+  document.getElementById("total").textContent = "Total Marks: " + total;
+  document.getElementById("average").textContent = "Average Marks: " + average.toFixed(2);
+  document.getElementById("grade").textContent = "Grade: " + grade;
+}
+
+
+
+//2.Grocery Shopping List //
+let groceryItems = [];
+
+function addItem() {
+  let input = document.getElementById("itemInput");
+  let item = input.value.trim();
+
+  if (item === "") {
+    alert("Please enter an item");
+    return;
+  }
+
+  groceryItems.push(item);
+  input.value = "";
+  displayItems();
+}
+
+function removeItem(index) {
+  groceryItems.splice(index, 1);
+  displayItems();
+}
+
+function displayItems() {
+  let list = document.getElementById("groceryList");
+  list.innerHTML = "";
+
+  groceryItems.forEach((item, index) => {
+    let li = document.createElement("li");
+    li.textContent = item;
+
+    let btn = document.createElement("button");
+    btn.textContent = "Remove";
+    btn.className = "remove-btn";
+    btn.onclick = () => removeItem(index);
+
+    li.appendChild(btn);
+    list.appendChild(li);
+  });
+}
+
+//3.Tip Calculator//
+function calculateTip(bill, tipPercent) {
+  return (bill * tipPercent) / 100;
+}
+
+function calculateTotal(bill, tip) {
+  return bill + tip;
+}
+
+function calculate() {
+  let bill = Number(document.getElementById("billAmount").value);
+  let tipPercent = Number(document.getElementById("tipPercent").value);
+
+  if (bill <= 0 || tipPercent < 0) {
+    alert("Please enter valid values");
+    return;
+  }
+
+  let tip = calculateTip(bill, tipPercent);
+  let total = calculateTotal(bill, tip);
+
+  document.getElementById("tipResult").textContent =
+    "Tip Amount: ₹" + tip.toFixed(2);
+
+  document.getElementById("totalResult").textContent =
+    "Total Amount: ₹" + total.toFixed(2);
+}
+
+
+//4.Basic To-Do List (Console Version)//
+let tasks = [];
+
+/* Add task */
+function addTask(taskName) {
+  tasks.push(taskName);
+  console.log("Task added:", taskName);
+}
+
+/* View tasks */
+function viewTasks() {
+  console.log("----- TO-DO LIST -----");
+  if (tasks.length === 0) {
+    console.log("No tasks available");
+  } else {
+    tasks.forEach((task, index) => {
+      console.log(index + ": " + task);
+    });
+  }
+}
+
+/* Delete task by index */
+function deleteTask(index) {
+  if (index >= 0 && index < tasks.length) {
+    console.log("Deleted:", tasks[index]);
+    tasks.splice(index, 1);
+  } else {
+    console.log("Invalid index");
+  }
+}
+
+/* UI helper functions */
+function addTaskUI() {
+  let taskInput = document.getElementById("taskInput");
+  let taskName = taskInput.value.trim();
+
+  if (taskName === "") {
+    alert("Enter a task name");
+    return;
+  }
+
+  addTask(taskName);
+  taskInput.value = "";
+}
+
+function deleteTaskUI() {
+  let index = Number(document.getElementById("deleteIndex").value);
+  deleteTask(index);
+}
+
+
+//5.Bill Splitting Calculator //
+function splitBill() {
+  let bill = Number(document.getElementById("billAmount").value);
+  let people = Number(document.getElementById("peopleCount").value);
+
+  if (bill <= 0 || people <= 0) {
+    alert("Please enter valid values");
+    return;
+  }
+
+  let amountPerPerson = bill / people;
+
+  document.getElementById("perPerson").textContent =
+    "Each person pays: ₹" + amountPerPerson.toFixed(2);
+}
+
+
+//6.Shopping Cart System  //
+let totalAmount = 0;
+
+function addToCart(price) {
+  totalAmount += price;
+  document.getElementById("total").textContent = "₹" + totalAmount;
+}
+
+function clearCart() {
+  totalAmount = 0;
+  document.getElementById("total").textContent = "₹0";
+}
+
+
+
+
+
+
+  </script>
+</body>
+</html>

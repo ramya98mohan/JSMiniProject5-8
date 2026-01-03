@@ -1,0 +1,932 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Miniproject Day6</title>
+</head>
+<style>
+/*1. Movie Booking System  */
+.container {
+  background: white;
+  width: 400px;
+  padding: 25px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  font-size: 16px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background-color: #2196F3;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+button:hover {
+  background-color: #1e88e5;
+}
+
+#message {
+  margin-top: 20px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* Media Query for Mobile */
+@media (max-width: 600px) {
+  .container {
+    width: 90%;
+    padding: 20px;
+  }
+  h1 {
+    font-size: 22px;
+  }
+  button {
+    font-size: 14px;
+  }
+}
+
+
+/*2.Product Inventory System*/
+.containertwo {
+  background: white;
+  width: 400px;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.containertwo h1, h2 {
+  margin-bottom: 15px;
+}
+
+.containertwo .input-section, .remove-section {
+  margin-bottom: 15px;
+}
+
+.containertwo input {
+  width: 45%;
+  padding: 10px;
+  margin: 5px 2%;
+  font-size: 16px;
+}
+
+.containertwo button {
+  padding: 10px 15px;
+  margin-top: 5px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.containertwo button:hover {
+  background-color: #45a049;
+}
+
+.containertwo ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 10px;
+}
+
+.containertwo li {
+  background: #eee;
+  padding: 10px;
+  margin-bottom: 5px;
+  border-radius: 5px;
+  text-align: left;
+}
+
+/* Media Query for Mobile */
+@media (max-width: 600px) {
+  .containertwo {
+    width: 90%;
+    padding: 20px;
+  }
+
+   .containertwo input {
+    width: 90%;
+    margin: 5px 0;
+  }
+}
+
+
+/*3. Library Book Tracker */
+
+.containerthree {
+  background: white;
+  width: 400px;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+h1, h2 {
+  margin-bottom: 15px;
+}
+
+input {
+  width: 70%;
+  padding: 10px;
+  margin: 5px 5px 5px 0;
+  font-size: 16px;
+}
+
+button {
+  padding: 10px 15px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 10px;
+}
+
+li {
+  background: #eee;
+  padding: 10px;
+  margin-bottom: 5px;
+  border-radius: 5px;
+  text-align: left;
+}
+
+/* Media Query for Mobile */
+@media (max-width: 600px) {
+  .container {
+    width: 90%;
+    padding: 20px;
+  }
+
+  input {
+    width: 100%;
+    margin-bottom: 8px;
+  }
+
+  button {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+}
+
+/*4.Employee Management System*/
+.containerfour {
+  background: white;
+  width: 450px;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+h1, h2 {
+  margin-bottom: 15px;
+}
+
+input {
+  width: 30%;
+  padding: 8px;
+  margin: 5px 2%;
+  font-size: 16px;
+}
+
+button {
+  padding: 10px 15px;
+  margin: 5px 0;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 10px;
+}
+
+li {
+  background: #eee;
+  padding: 10px;
+  margin-bottom: 5px;
+  border-radius: 5px;
+  text-align: left;
+}
+
+.info-section p {
+  margin: 8px 0;
+  font-weight: bold;
+}
+
+/* Media Query for Mobile */
+@media (max-width: 600px) {
+  .container {
+    width: 90%;
+    padding: 20px;
+  }
+
+  input {
+    width: 90%;
+    margin-bottom: 8px;
+  }
+
+  button {
+    width: 100%;
+    margin-bottom: 8px;
+  }
+}
+
+/*5.Product inventory system*/
+.container {
+  background: white;
+  width: 400px;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+h1, h2 {
+  margin-bottom: 15px;
+}
+
+input {
+  width: 45%;
+  padding: 10px;
+  margin: 5px 2%;
+  font-size: 16px;
+}
+
+button {
+  padding: 10px 15px;
+  margin-top: 5px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 10px;
+}
+
+li {
+  background: #eee;
+  padding: 10px;
+  margin-bottom: 5px;
+  border-radius: 5px;
+  text-align: left;
+}
+
+/* Media Query for Mobile */
+@media (max-width: 600px) {
+  .container {
+    width: 90%;
+    padding: 20px;
+  }
+
+  input {
+    width: 90%;
+    margin-bottom: 8px;
+  }
+
+  button {
+    width: 100%;
+    margin-bottom: 8px;
+  }
+}
+
+
+/*6.Student Record Management System*/
+.container {
+  background: white;
+  width: 450px;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+h1, h2 {
+  margin-bottom: 15px;
+}
+
+input {
+  width: 28%;
+  padding: 8px;
+  margin: 5px 1%;
+  font-size: 16px;
+}
+
+button {
+  padding: 10px 15px;
+  margin: 5px 0;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 10px;
+  text-align: left;
+}
+
+li {
+  background: #eee;
+  padding: 10px;
+  margin-bottom: 5px;
+  border-radius: 5px;
+}
+
+#averageMarks {
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+/* Media Query for Mobile */
+@media (max-width: 600px) {
+  .container {
+    width: 90%;
+    padding: 20px;
+  }
+
+  input {
+    width: 90%;
+    margin: 5px 0;
+  }
+
+  button {
+    width: 100%;
+    margin-bottom: 8px;
+  }
+}
+</style>
+<body>
+    <h1>1. Movie Booking System  </h1>
+ <div class="container">
+    <h1>Movie Booking System</h1>
+
+    <p>Available Movies: <span id="moviesList"></span></p>
+
+    <input type="text" id="movieInput" placeholder="Enter movie name to book">
+    <button onclick="bookMovie()">Book Ticket</button>
+
+    <p id="message"></p>
+  </div>
+
+<h1>2.Product Inventory System</h1>
+<div class="containertwo">
+    <h1>Product Inventory System</h1>
+
+    <div class="input-section">
+      <input type="text" id="productName" placeholder="Product Name">
+      <input type="number" id="productQty" placeholder="Quantity">
+      <button onclick="addProduct()">Add Product</button>
+    </div>
+
+    <div class="remove-section">
+      <input type="text" id="removeName" placeholder="Product Name to Remove">
+      <button onclick="removeProduct()">Remove Product</button>
+    </div>
+
+    <h2>Inventory:</h2>
+    <ul id="inventoryList"></ul>
+  </div>
+
+
+<h1>3. Library Book Tracker </h1>
+
+  <div class="containerthree">
+    <h1>Library Book Tracker</h1>
+
+    <div class="borrow-section">
+      <input type="text" id="borrowTitle" placeholder="Book title to borrow">
+      <button onclick="borrowBook()">Borrow Book</button>
+    </div>
+
+    <div class="return-section">
+      <input type="text" id="returnTitle" placeholder="Book title to return">
+      <button onclick="returnBook()">Return Book</button>
+    </div>
+
+    <h2>Borrowed Books:</h2>
+    <ul id="borrowedList"></ul>
+  </div>
+
+<h1>4.Employee Management System</h1>
+<div class="containerfour">
+    <h1>Employee Management System</h1>
+
+    <div class="add-section">
+      <input type="text" id="empName" placeholder="Employee Name">
+      <input type="text" id="empRole" placeholder="Role">
+      <input type="number" id="empSalary" placeholder="Salary">
+      <button onclick="addEmployee()">Add Employee</button>
+    </div>
+
+    <div class="remove-section">
+      <input type="text" id="removeName" placeholder="Employee Name to Remove">
+      <button onclick="removeEmployee()">Remove Employee</button>
+    </div>
+
+    <div class="info-section">
+      <button onclick="averageSalary()">Average Salary</button>
+      <p id="avgSalary"></p>
+
+      <button onclick="listRoles()">List Roles</button>
+      <p id="rolesList"></p>
+    </div>
+
+    <h2>Employee List:</h2>
+    <ul id="employeeList"></ul>
+  </div>
+
+
+<h1>5.Product inventory system</h1>
+ <div class="container">
+    <h1>Product Inventory System</h1>
+
+    <div class="add-section">
+      <input type="text" id="productName" placeholder="Product Name">
+      <input type="number" id="productQty" placeholder="Quantity">
+      <button onclick="addProduct()">Add Product</button>
+    </div>
+
+    <div class="remove-section">
+      <input type="text" id="removeName" placeholder="Product Name to Remove">
+      <button onclick="removeProduct()">Remove Product</button>
+    </div>
+
+    <h2>Inventory:</h2>
+    <ul id="inventoryList"></ul>
+  </div>
+
+
+ <h1> 6.Student Record Management System</h1>
+ <div class="container">
+    <h1>Student Record Management</h1>
+
+    <div class="input-section">
+      <input type="text" id="studentName" placeholder="Student Name">
+      <input type="number" id="studentAge" placeholder="Age">
+      <input type="number" id="studentMarks" placeholder="Marks">
+      <button onclick="addStudent()">Add Student</button>
+    </div>
+
+    <h2>Student Records:</h2>
+    <ul id="studentList"></ul>
+
+    <p id="averageMarks"></p>
+  </div>
+    <script>
+//1. Movie Booking System  //
+// Array of available movies
+let movies = ["Inception", "Avatar", "Titanic", "Avengers", "Interstellar"];
+
+// Display available movies
+document.getElementById("moviesList").textContent = movies.join(", ");
+
+// Function to book movie
+function bookMovie() {
+  let movieName = document.getElementById("movieInput").value.trim();
+
+  if (movieName === "") {
+    alert("Please enter a movie name");
+    return;
+  }
+
+  let message = document.getElementById("message");
+
+  // Check availability (case-insensitive)
+  let found = movies.some(
+    (movie) => movie.toLowerCase() === movieName.toLowerCase()
+  );
+
+  if (found) {
+    message.style.color = "green";
+    message.textContent = "Ticket booked for " + movieName + "!";
+  } else {
+    message.style.color = "red";
+    message.textContent = "Movie not available";
+  }
+
+  // Clear input
+  document.getElementById("movieInput").value = "";
+}
+
+//2.Product Inventory System//
+let inventory = [
+  { name: "Laptop", quantity: 10 },
+  { name: "Mouse", quantity: 25 },
+  { name: "Keyboard", quantity: 15 }
+];
+
+// Display inventory
+function displayInventory() {
+  let list = document.getElementById("inventoryList");
+  list.innerHTML = "";
+  if (inventory.length === 0) {
+    list.innerHTML = "<li>No products in inventory</li>";
+    return;
+  }
+  inventory.forEach((product) => {
+    let li = document.createElement("li");
+    li.textContent = `${product.name} - Quantity: ${product.quantity}`;
+    list.appendChild(li);
+  });
+}
+
+// Add product
+function addProduct() {
+  let name = document.getElementById("productName").value.trim();
+  let qty = Number(document.getElementById("productQty").value);
+
+  if (name === "" || qty <= 0) {
+    alert("Enter valid product name and quantity");
+    return;
+  }
+
+  // Check if product exists, then update quantity
+  let existing = inventory.find(p => p.name.toLowerCase() === name.toLowerCase());
+  if (existing) {
+    existing.quantity += qty;
+  } else {
+    inventory.push({ name: name, quantity: qty });
+  }
+
+  document.getElementById("productName").value = "";
+  document.getElementById("productQty").value = "";
+  displayInventory();
+}
+
+// Remove product
+function removeProduct() {
+  let name = document.getElementById("removeName").value.trim();
+  if (name === "") {
+    alert("Enter a product name to remove");
+    return;
+  }
+
+  let index = inventory.findIndex(p => p.name.toLowerCase() === name.toLowerCase());
+  if (index !== -1) {
+    inventory.splice(index, 1);
+    alert(`${name} removed from inventory`);
+  } else {
+    alert("Product not found");
+  }
+
+  document.getElementById("removeName").value = "";
+  displayInventory();
+}
+
+// Initial display
+displayInventory();
+
+
+//3. Library Book Tracker //
+let books = [
+  { title: "Harry Potter", author: "J.K. Rowling", isBorrowed: false },
+  { title: "The Hobbit", author: "J.R.R. Tolkien", isBorrowed: false },
+  { title: "1984", author: "George Orwell", isBorrowed: false }
+];
+
+// Display borrowed books
+function displayBorrowedBooks() {
+  let list = document.getElementById("borrowedList");
+  list.innerHTML = "";
+
+  let borrowedBooks = books.filter(book => book.isBorrowed);
+  if (borrowedBooks.length === 0) {
+    list.innerHTML = "<li>No books borrowed</li>";
+    return;
+  }
+
+  borrowedBooks.forEach(book => {
+    let li = document.createElement("li");
+    li.textContent = `${book.title} by ${book.author}`;
+    list.appendChild(li);
+  });
+}
+
+// Borrow a book
+function borrowBook() {
+  let title = document.getElementById("borrowTitle").value.trim();
+  if (title === "") {
+    alert("Enter a book title to borrow");
+    return;
+  }
+
+  let book = books.find(b => b.title.toLowerCase() === title.toLowerCase());
+  if (!book) {
+    alert("Book not found");
+  } else if (book.isBorrowed) {
+    alert("Book is already borrowed");
+  } else {
+    book.isBorrowed = true;
+    alert(`You borrowed "${book.title}"`);
+    displayBorrowedBooks();
+  }
+
+  document.getElementById("borrowTitle").value = "";
+}
+
+// Return a book
+function returnBook() {
+  let title = document.getElementById("returnTitle").value.trim();
+  if (title === "") {
+    alert("Enter a book title to return");
+    return;
+  }
+
+  let book = books.find(b => b.title.toLowerCase() === title.toLowerCase());
+  if (!book) {
+    alert("Book not found");
+  } else if (!book.isBorrowed) {
+    alert("This book is not borrowed");
+  } else {
+    book.isBorrowed = false;
+    alert(`You returned "${book.title}"`);
+    displayBorrowedBooks();
+  }
+
+  document.getElementById("returnTitle").value = "";
+}
+
+// Initial display
+displayBorrowedBooks();
+
+
+//4.Employee Management System//
+let employees = [
+  { name: "Alice", role: "Manager", salary: 50000 },
+  { name: "Bob", role: "Developer", salary: 40000 },
+  { name: "Charlie", role: "Designer", salary: 35000 }
+];
+
+// Display employees
+function displayEmployees() {
+  let list = document.getElementById("employeeList");
+  list.innerHTML = "";
+  if (employees.length === 0) {
+    list.innerHTML = "<li>No employees available</li>";
+    return;
+  }
+  employees.forEach(emp => {
+    let li = document.createElement("li");
+    li.textContent = `${emp.name} - ${emp.role} - ₹${emp.salary}`;
+    list.appendChild(li);
+  });
+}
+
+// Add employee
+function addEmployee() {
+  let name = document.getElementById("empName").value.trim();
+  let role = document.getElementById("empRole").value.trim();
+  let salary = Number(document.getElementById("empSalary").value);
+
+  if (!name || !role || salary <= 0) {
+    alert("Enter valid employee details");
+    return;
+  }
+
+  employees.push({ name, role, salary });
+  displayEmployees();
+
+  document.getElementById("empName").value = "";
+  document.getElementById("empRole").value = "";
+  document.getElementById("empSalary").value = "";
+}
+
+// Remove employee
+function removeEmployee() {
+  let name = document.getElementById("removeName").value.trim();
+  let index = employees.findIndex(emp => emp.name.toLowerCase() === name.toLowerCase());
+  if (index !== -1) {
+    employees.splice(index, 1);
+    alert(`${name} removed`);
+    displayEmployees();
+  } else {
+    alert("Employee not found");
+  }
+  document.getElementById("removeName").value = "";
+}
+
+// Average salary
+function averageSalary() {
+  if (employees.length === 0) {
+    document.getElementById("avgSalary").textContent = "No employees available";
+    return;
+  }
+  let total = employees.reduce((sum, emp) => sum + emp.salary, 0);
+  let avg = total / employees.length;
+  document.getElementById("avgSalary").textContent = "Average Salary: ₹" + avg.toFixed(2);
+}
+
+// List unique roles
+function listRoles() {
+  let roles = [...new Set(employees.map(emp => emp.role))];
+  document.getElementById("rolesList").textContent = roles.join(", ");
+}
+
+// Initial display
+displayEmployees();
+
+
+
+//5.Product Inventory System//
+letinventory = [
+  { name: "Laptop", quantity: 10 },
+  { name: "Mouse", quantity: 25 },
+  { name: "Keyboard", quantity: 15 }
+];
+
+// Display inventory
+function displayInventory() {
+  let list = document.getElementById("inventoryList");
+  list.innerHTML = "";
+  if (inventory.length === 0) {
+    list.innerHTML = "<li>No products in inventory</li>";
+    return;
+  }
+  inventory.forEach((product) => {
+    let li = document.createElement("li");
+    li.textContent = `${product.name} - Quantity: ${product.quantity}`;
+    list.appendChild(li);
+  });
+}
+
+// Add product
+function addProduct() {
+  let name = document.getElementById("productName").value.trim();
+  let qty = Number(document.getElementById("productQty").value);
+
+  if (name === "" || qty <= 0) {
+    alert("Enter valid product name and quantity");
+    return;
+  }
+
+  // Check if product exists, then update quantity
+  let existing = inventory.find(p => p.name.toLowerCase() === name.toLowerCase());
+  if (existing) {
+    existing.quantity += qty;
+  } else {
+    inventory.push({ name: name, quantity: qty });
+  }
+
+  document.getElementById("productName").value = "";
+  document.getElementById("productQty").value = "";
+  displayInventory();
+}
+
+// Remove product
+function removeProduct() {
+  let name = document.getElementById("removeName").value.trim();
+  if (name === "") {
+    alert("Enter a product name to remove");
+    return;
+  }
+
+  let index = inventory.findIndex(p => p.name.toLowerCase() === name.toLowerCase());
+  if (index !== -1) {
+    inventory.splice(index, 1);
+    alert(`${name} removed from inventory`);
+  } else {
+    alert("Product not found");
+  }
+
+  document.getElementById("removeName").value = "";
+  displayInventory();
+}
+
+// Initial display
+displayInventory();
+
+
+
+
+
+
+
+//6.Student Record Management System//
+let students = [
+  { name: "Alice", age: 16, marks: 85 },
+  { name: "Bob", age: 17, marks: 78 },
+  { name: "Charlie", age: 16, marks: 92 }
+];
+
+// Display students and average marks
+function displayStudents() {
+  let list = document.getElementById("studentList");
+  list.innerHTML = "";
+
+  if (students.length === 0) {
+    list.innerHTML = "<li>No student records</li>";
+    document.getElementById("averageMarks").textContent = "";
+    return;
+  }
+
+  let totalMarks = 0;
+
+  students.forEach(student => {
+    totalMarks += student.marks;
+    let li = document.createElement("li");
+    li.textContent = `Name: ${student.name}, Age: ${student.age}, Marks: ${student.marks}`;
+    list.appendChild(li);
+  });
+
+  let avgMarks = totalMarks / students.length;
+  document.getElementById("averageMarks").textContent = `Class Average Marks: ${avgMarks.toFixed(2)}`;
+}
+
+// Add new student
+function addStudent() {
+  let name = document.getElementById("studentName").value.trim();
+  let age = Number(document.getElementById("studentAge").value);
+  let marks = Number(document.getElementById("studentMarks").value);
+
+  if (!name || age <= 0 || marks < 0 || marks > 100) {
+    alert("Enter valid student details");
+    return;
+  }
+
+  students.push({ name, age, marks });
+
+  document.getElementById("studentName").value = "";
+  document.getElementById("studentAge").value = "";
+  document.getElementById("studentMarks").value = "";
+
+  displayStudents();
+}
+
+// Initial display
+displayStudents();
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </script>
+</body>
+</html>
